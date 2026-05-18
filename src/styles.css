@@ -718,9 +718,22 @@ p {
   gap: 48px;
   align-items: start;
   padding: 56px;
+  overflow: hidden;
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: linear-gradient(135deg, rgba(99, 13, 17, 0.34), rgba(35, 31, 31, 0.88));
+}
+
+.highlight-band .section-heading,
+.highlight-list,
+.highlight-item {
+  min-width: 0;
+}
+
+.highlight-band h2,
+.highlight-item h3,
+.highlight-item p {
+  overflow-wrap: break-word;
 }
 
 .highlight-list {
@@ -1380,6 +1393,25 @@ textarea[aria-invalid="true"] {
 
   .section {
     padding: 72px 0;
+  }
+
+  .highlight-band {
+    gap: 22px;
+    padding: 26px 22px;
+  }
+
+  .highlight-band .section-heading {
+    margin-bottom: 0;
+  }
+
+  .highlight-band h2 {
+    font-size: clamp(26px, 8vw, 30px);
+    line-height: 1.12;
+    text-wrap: balance;
+  }
+
+  .highlight-item {
+    padding: 20px 18px;
   }
 
   .page-hero.compact {
