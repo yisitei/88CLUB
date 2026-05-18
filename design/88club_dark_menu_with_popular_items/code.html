@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Menu - Artisanal Brew</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-tint": "#ffb3ae",
+                        "surface-container-high": "#2d2929",
+                        "surface": "#161212",
+                        "on-primary-fixed-variant": "#822525",
+                        "surface-dim": "#161212",
+                        "surface-bright": "#3d3838",
+                        "surface-container-low": "#1f1b1b",
+                        "primary-fixed": "#ffdad7",
+                        "on-primary": "#630d11",
+                        "surface-container-highest": "#393433",
+                        "secondary-fixed": "#ebe2cd",
+                        "on-secondary": "#353022",
+                        "inverse-on-surface": "#342f2f",
+                        "primary-fixed-dim": "#ffb3ae",
+                        "outline": "#a48b89",
+                        "on-error-container": "#ffdad6",
+                        "tertiary": "#e8c086",
+                        "on-tertiary-fixed-variant": "#5d4213",
+                        "on-background": "#eae0e0",
+                        "on-primary-fixed": "#410004",
+                        "error-container": "#93000a",
+                        "error": "#ffb4ab",
+                        "on-surface": "#eae0e0",
+                        "on-secondary-container": "#c0b8a4",
+                        "secondary": "#cec6b2",
+                        "on-primary-container": "#ec746e",
+                        "inverse-surface": "#eae0e0",
+                        "secondary-fixed-dim": "#cec6b2",
+                        "primary": "#ffb3ae",
+                        "on-error": "#690005",
+                        "tertiary-container": "#432c00",
+                        "on-surface-variant": "#ddc0bd",
+                        "primary-container": "#630d11",
+                        "on-tertiary": "#432c00",
+                        "outline-variant": "#564240",
+                        "inverse-primary": "#a23c3a",
+                        "surface-variant": "#393433",
+                        "background": "#161212",
+                        "surface-container-lowest": "#110d0d",
+                        "on-tertiary-fixed": "#281800",
+                        "on-tertiary-container": "#b6935c",
+                        "secondary-container": "#4e4939",
+                        "tertiary-fixed-dim": "#e8c086",
+                        "on-secondary-fixed-variant": "#4c4637",
+                        "on-secondary-fixed": "#1f1b0f",
+                        "tertiary-fixed": "#ffdeae",
+                        "surface-container": "#231f1f"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "80px",
+                        "unit": "8px",
+                        "section-gap": "120px",
+                        "margin-mobile": "20px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["Plus Jakarta Sans"],
+                        "headline-xl-mobile": ["Playfair Display"],
+                        "headline-xl": ["Playfair Display"],
+                        "headline-lg": ["Playfair Display"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "headline-md": ["Playfair Display"],
+                        "body-lg": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "label-md": ["14px", { "lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "headline-xl-mobile": ["40px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "headline-xl": ["64px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-lg": ["48px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: theme('colors.background');
+            color: theme('colors.on-background');
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col font-body-md text-body-md bg-background text-on-background">
+<!-- TopNavBar -->
+<nav class="bg-surface/90 backdrop-blur-md full-width top-0 sticky z-50 shadow-sm border-b border-outline-variant/20">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-unit-3 w-full max-w-screen-2xl mx-auto">
+<a class="font-headline-md text-headline-md text-primary tracking-tight" href="#">Artisanal Brew</a>
+<div class="hidden md:flex space-x-gutter items-center">
+<a class="text-on-surface-variant font-body-md hover:text-primary transition-colors duration-300" href="#">Home</a>
+<a class="text-primary border-b-2 border-primary pb-1 font-body-md hover:text-primary-fixed-dim transition-colors duration-300" href="#">Menu</a>
+<a class="text-on-surface-variant font-body-md hover:text-primary transition-colors duration-300" href="#">Contact</a>
+<a class="text-on-surface-variant font-body-md hover:text-primary transition-colors duration-300" href="#">Gallery</a>
+</div>
+<button class="hidden md:block bg-secondary-fixed text-on-secondary px-6 py-3 font-label-md text-label-md hover:bg-tertiary-fixed transition-colors duration-300 rounded scale-95 duration-200 ease-in-out">
+                Reserve Table
+            </button>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="flex-grow flex flex-col items-center justify-center pt-section-gap pb-section-gap px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-12">
+<h1 class="font-headline-xl text-headline-xl md:font-headline-xl text-primary mb-4">Our Menu</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Discover our carefully curated selection of artisanal beverages and culinary delights.</p>
+</div>
+<div class="w-full max-w-screen-2xl mx-auto rounded-xl shadow-2xl bg-surface-container-low border border-outline-variant/20 p-2 md:p-8">
+<div class="overflow-x-auto w-full rounded-lg">
+<img alt="Full Menu for 88CLUB featuring artisanal selections" class="w-full min-w-[800px] h-auto object-contain rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLytpY_0c3uS4NrhtXBOCfspF4-ROCEkwkfISlgoKgrmWZmSifb6F_zKnEBQlKj71TXqpy_grsI-TdgmVAr4UHhZiASFRvQ2fbm7y_Y5T3Dz8mfGLm03u-eMv6hCXlKsPM4dwUjTKrTJFFDNlN-BcGExP0Dpke95d4YAoxVQq6YuOBcGCRgjBKh5Ad9lvaf2vGNOykTLt0-mPheaLhkhmnGytMUjNojv74r3DStGRmQic_I4BvYtqx-a1ryjyoiBXyY2c1zfDOstE"/>
+</div>
+</div>
+<!-- Popular Menu Section -->
+<div class="mt-section-gap w-full max-w-screen-2xl mx-auto">
+<div class="text-center mb-12">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Popular Menu</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Card 1 -->
+<div class="bg-surface-container rounded-xl overflow-hidden shadow-lg border border-outline-variant/20 flex flex-col transition-transform hover:-translate-y-1 duration-300">
+<img alt="Signature Latte" class="w-full h-64 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcngZug8-HVG3xdqj4YrKHbVcfjqSwssbL68UT_OrrfKmBdsWwSBzJbQSHl_WyTrU5DPmuW0EwQxXKWXkDAgStGd4pTJJHxEJ9Aw4ecQm_DfD0V6D0w2sAPpolrJ17cmudn4AE_RgsnlWlG11zWpR5j-VJQrV8-8IfM_EtxiyuczmfXi4Ill5K8iKx_pQygbmYRIGEQhuInmea0W4U4Vc55GAPR2Ie6X-JJeoMciNe3fyUT6Q4umGinImcTQYecpcJFqCqSn8D1TQ"/>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Signature Latte</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow">Our signature blend with silky micro-foam and artisanal heart art.</p>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container rounded-xl overflow-hidden shadow-lg border border-outline-variant/20 flex flex-col transition-transform hover:-translate-y-1 duration-300">
+<img alt="Chocolate Croissant" class="w-full h-64 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-niU5XVQfWsO3-PYj1Cby2g1weS7ADJPahgqlehaU94OCeXmpnqtTTy-lXPAg63UODgRacUE91ozJHfMdG9yTyJKLLZdyK6qfwyvgUZSdX5NubdVACysYz-YTWAgfkL6zmPJdUEkr38dOFg08KWdWfe6TkfgrScp5bVWU9PRVh-hcTyA3oJq8cKdEka5B9JVSTjpdPPA1TXET4ShbqyVNHA-e4aJFKg6trk1nMWV9ivyU2zZSjZ9k6TKDkxpdFSkJ9_6M2O5YO3w"/>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Chocolate Croissant</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow">Buttery, flaky pastry filled with premium dark chocolate.</p>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container rounded-xl overflow-hidden shadow-lg border border-outline-variant/20 flex flex-col transition-transform hover:-translate-y-1 duration-300">
+<img alt="88 Special Iced Coffee" class="w-full h-64 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNgroqlyE50xWwvaHhLFnl0sIGJGZ1FC3mvaNA5NmY6bd5r6ycFh-Bm5H289Zj3byn9hLSU_YGXGzJkNb7L0CqH3CUBw45ntYrz9W5n355ltPylOjS6_BlThxumKxbN606RIxjbxWqGUQYvacbZCiVoiMBk93Vw1ff6gAFJkl8w4CyqTnm_ohSjyiWF4HVkf-uEXjdljjXWGtnjchDixlUGnCUWA9_em75n7orPQJhPrLNlkLOkO8cXUxpCfa0BEOAMsPnDg_-vjw"/>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">88 Special Iced Coffee</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow">Chilled layers of milk and bold espresso for the perfect refresh.</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest full-width mt-section-gap border-t border-outline-variant/30">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop py-unit-8 w-full max-w-screen-2xl mx-auto">
+<div class="mb-4 md:mb-0">
+<span class="font-headline-md text-headline-md text-primary">Artisanal Brew</span>
+</div>
+<div class="flex space-x-gutter mb-4 md:mb-0">
+<a class="font-label-md text-label-md text-on-surface-variant opacity-80 hover:text-secondary-fixed transition-opacity duration-200" href="#">Privacy</a>
+<a class="font-label-md text-label-md text-on-surface-variant opacity-80 hover:text-secondary-fixed transition-opacity duration-200" href="#">Terms</a>
+<a class="font-label-md text-label-md text-on-surface-variant opacity-80 hover:text-secondary-fixed transition-opacity duration-200" href="#">Careers</a>
+<a class="font-label-md text-label-md text-on-surface-variant opacity-80 hover:text-secondary-fixed transition-opacity duration-200" href="#">Locations</a>
+</div>
+<div>
+<p class="font-body-md text-body-md text-secondary-fixed-dim">© 2024 Artisanal Brew. Crafting moments, one cup at a time.</p>
+</div>
+</div>
+</footer>
+</body></html>

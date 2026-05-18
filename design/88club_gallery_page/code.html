@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>88club - Gallery</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "tertiary-fixed-dim": "#e8c086",
+                      "on-error-container": "#ffdad6",
+                      "surface-container-low": "#1f1b1b",
+                      "outline-variant": "#564240",
+                      "outline": "#a48b89",
+                      "on-background": "#eae0e0",
+                      "on-surface": "#eae0e0",
+                      "on-primary-fixed-variant": "#822525",
+                      "inverse-on-surface": "#342f2f",
+                      "primary-container": "#630d11",
+                      "on-primary": "#630d11",
+                      "on-error": "#690005",
+                      "on-primary-fixed": "#410004",
+                      "surface-dim": "#161212",
+                      "secondary": "#cec6b2",
+                      "error": "#ffb4ab",
+                      "tertiary-container": "#432c00",
+                      "secondary-container": "#4e4939",
+                      "error-container": "#93000a",
+                      "surface-tint": "#ffb3ae",
+                      "surface-container-lowest": "#110d0d",
+                      "primary": "#ffb3ae",
+                      "inverse-primary": "#a23c3a",
+                      "primary-fixed-dim": "#ffb3ae",
+                      "on-tertiary": "#432c00",
+                      "on-secondary-fixed": "#1f1b0f",
+                      "surface-bright": "#3d3838",
+                      "on-tertiary-fixed": "#281800",
+                      "on-secondary": "#353022",
+                      "on-tertiary-fixed-variant": "#5d4213",
+                      "primary-fixed": "#ffdad7",
+                      "on-secondary-container": "#c0b8a4",
+                      "surface-container": "#231f1f",
+                      "surface-variant": "#393433",
+                      "on-surface-variant": "#ddc0bd",
+                      "surface-container-high": "#2d2929",
+                      "tertiary-fixed": "#ffdeae",
+                      "on-primary-container": "#ec746e",
+                      "inverse-surface": "#eae0e0",
+                      "background": "#161212",
+                      "secondary-fixed-dim": "#cec6b2",
+                      "secondary-fixed": "#ebe2cd",
+                      "on-tertiary-container": "#b6935c",
+                      "tertiary": "#e8c086",
+                      "on-secondary-fixed-variant": "#4c4637",
+                      "surface-container-highest": "#393433",
+                      "surface": "#161212"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "unit": "8px",
+                      "section-gap": "120px",
+                      "margin-mobile": "20px",
+                      "gutter": "24px",
+                      "margin-desktop": "80px"
+              },
+              "fontFamily": {
+                      "headline-xl": [
+                              "Playfair Display"
+                      ],
+                      "headline-lg": [
+                              "Playfair Display"
+                      ],
+                      "headline-md": [
+                              "Playfair Display"
+                      ],
+                      "body-md": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "label-md": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "body-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "headline-xl-mobile": [
+                              "Playfair Display"
+                      ]
+              },
+              "fontSize": {
+                      "headline-xl": [
+                              "64px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-md": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "1.4",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-xl-mobile": [
+                              "40px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "700"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+</head>
+<body class="bg-background text-on-background antialiased min-h-screen flex flex-col font-body-md text-body-md selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="bg-background dark:bg-background text-primary dark:text-primary font-body-md text-body-md w-full top-0 sticky border-b border-outline-variant/30 z-50 transition-all duration-300 ease-in-out">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-6 max-w-full mx-auto">
+<a class="font-headline-md text-headline-md text-primary dark:text-primary tracking-tighter" href="#">
+                88club
+            </a>
+<div class="hidden md:flex items-center gap-gutter">
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:text-primary-fixed-dim duration-300" href="#">Home</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:text-primary-fixed-dim duration-300" href="#">Menu</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:text-primary-fixed-dim duration-300" href="#">Contact</a>
+<a class="text-primary font-bold border-b-2 border-primary pb-1" href="#">Gallery</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="bg-secondary-fixed text-primary-container px-6 py-2 rounded-DEFAULT font-label-md hover:bg-secondary transition-colors duration-300 hidden md:block">
+                    Book a Table
+                </button>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Canvas -->
+<main class="flex-grow flex flex-col">
+<!-- Hero Section -->
+<section class="px-margin-mobile md:px-margin-desktop py-section-gap flex flex-col items-center justify-center text-center max-w-4xl mx-auto">
+<h1 class="font-headline-xl-mobile md:font-headline-xl text-headline-xl-mobile md:text-headline-xl text-primary mb-6">
+                Our Legacy &amp; Moments
+            </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                A visual journey through the heritage of 88club. From our historic beginnings to the warm, modern gatherings of today, we invite you to explore the moments that make us.
+            </p>
+</section>
+<!-- Gallery Grid -->
+<section class="px-margin-mobile md:px-margin-desktop pb-section-gap">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Image 1: Historic -->
+<div class="md:col-span-5 group cursor-pointer relative overflow-hidden rounded-lg aspect-[3/4]">
+<div class="absolute inset-0 bg-surface-container transition-transform duration-700 group-hover:scale-105">
+<img alt="Where It Began" class="w-full h-full object-cover opacity-90 group-hover:opacity-100 transition-opacity duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6mxQfhxMbhb1e_jpZDuKkU51NkTkWP-1JuByReCaSWf0QEx-ezRckhgzP8gmzeh7v_ZMwDl_iz9l1H_YIZcuvBgpAbBwQ7K4jRx3a0sWBapbtPig-vyEjRLnzHSPl_RrEFzHWgR5TsKNoySvgctWhe-lLow2hKocoqM0dcGCyMQ1DTyYIHE5-AKxVox9zaVNEHuSllmOLNl4FiUC1yTneqRekt0wR4sqxcrpit1CswuIOVleSjDco1XB5eiNxMAevpS2rmUsXCZU"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-80"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Where It Began</h3>
+<p class="font-body-md text-body-md text-on-surface-variant opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">
+                            A historic black and white photo of our founders, establishing the roots of our artisanal approach.
+                        </p>
+</div>
+</div>
+<!-- Image 2: Workshops -->
+<div class="md:col-span-7 group cursor-pointer relative overflow-hidden rounded-lg aspect-square md:aspect-auto">
+<div class="absolute inset-0 bg-surface-container transition-transform duration-700 group-hover:scale-105">
+<img alt="Community Workshops" class="w-full h-full object-cover opacity-90 group-hover:opacity-100 transition-opacity duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCag9KFaOGSZs223Lp72mseWRCif0GWTjb-SU91Sqwb1xisJNr7fMncfGgMSHJQ117bkyb7g1oyb_DDovl0gJbtc6e5BYpPAOVTrnBodSgeX1QK3PuM4iwufmOQLb3LaW8rfDcqCL78K-vks7hduG2kK2TPyu9amgSyA_zgGYsenFpskbypkAkNCgn0qXnd9RR8HLrLKMbiVUKU37UPQVUQdvHUxTsK8IL3upDyyaFHcJfGJ6FrdsszhVM_DQoTCrRCLbs6d1QZY-w"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-80"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Community Workshops</h3>
+<p class="font-body-md text-body-md text-on-surface-variant opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">
+                            Sharing our craft. A barista workshop bringing together coffee enthusiasts.
+                        </p>
+</div>
+</div>
+<!-- Image 3: Interior -->
+<div class="md:col-span-7 group cursor-pointer relative overflow-hidden rounded-lg aspect-square md:aspect-auto">
+<div class="absolute inset-0 bg-surface-container transition-transform duration-700 group-hover:scale-105">
+<img alt="The Quiet Hour" class="w-full h-full object-cover opacity-90 group-hover:opacity-100 transition-opacity duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-kiV57Z2f6P8cdmmlJ1qIJZBGP_j34b9G5DoTqr-WRnmt-Db1fLlL0l_bl3qYoD_i4gQyyOGCo960pp1fm7jPAiQ9p4l4r2BTgZMX-rEB73vSHIX3uIfTMq6OalrD2d2949q1yV6IKrNyZcyGdtWF7vLQgVulX49cA8wVcwRRBavUWyUEpd28eZCid5Z6NJGZdt5r2Ycta05QOAjVTUNj9u6r2ls3NdHLmlGLnzu4gTPDFdaphWbzCvVM8dsh0RycARXGEQ0lTc0"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-80"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+<h3 class="font-headline-md text-headline-md text-primary mb-2">The Quiet Hour</h3>
+<p class="font-body-md text-body-md text-on-surface-variant opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">
+                            Cozy interiors and the perfect ambient lighting for a moment of reflection.
+                        </p>
+</div>
+</div>
+<!-- Image 4: Gathering -->
+<div class="md:col-span-5 group cursor-pointer relative overflow-hidden rounded-lg aspect-[3/4]">
+<div class="absolute inset-0 bg-surface-container transition-transform duration-700 group-hover:scale-105">
+<img alt="Memorial Evenings" class="w-full h-full object-cover opacity-90 group-hover:opacity-100 transition-opacity duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5raPtpn0RdCJwHlf1qnB0JM0t1cCqdrICXDf4IP62qpQAsb8sI98MIc-SvOttD7rp1cON5CDb5mRNPMYYPEH7skgSIjO8t6Fk4ctxnofsvFTJbldq4Tsw0e-dU_L0dFl7txq7E3oFeOmQhWVCzI8-1Tv2IssPyIEyVHSBFdjTGSZsrwDnixskMKEA-NnbXa-mZrJHSHy-NV775QuwAntWPh724CsOt9JxogQrzOA7ZA103YYbxsX1mOXowMvV-aMkzB365-TCPis"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-80"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Memorial Evenings</h3>
+<p class="font-body-md text-body-md text-on-surface-variant opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">
+                            Warm gatherings honoring our past and celebrating the vibrant present community.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-lowest text-tertiary dark:text-tertiary font-body-md text-body-md w-full py-section-gap flex flex-col items-center gap-unit px-margin-mobile md:px-margin-desktop opacity-80 hover:opacity-100 transition-all duration-300 ease-in-out">
+<div class="font-headline-md text-headline-md text-primary mb-6">
+            88club
+        </div>
+<div class="flex flex-wrap justify-center gap-6 mb-8">
+<a class="text-on-surface-variant hover:text-tertiary-fixed transition-colors" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant hover:text-tertiary-fixed transition-colors" href="#">Terms of Service</a>
+<a class="text-on-surface-variant hover:text-tertiary-fixed transition-colors" href="#">Careers</a>
+<a class="text-on-surface-variant hover:text-tertiary-fixed transition-colors" href="#">Press Kit</a>
+</div>
+<div class="text-on-surface-variant text-center">
+            © 2024 88club. Artisanal Coffee &amp; Heritage.
+        </div>
+</footer>
+</body></html>
